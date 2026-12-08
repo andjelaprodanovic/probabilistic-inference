@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "probinfer"
+version = "0.1.0"
+description = "Exact and approximate inference from scratch: Bayesian-network sampling and particle filtering vs exact answers"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Anđela Prodanović" }]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22", "pandas>=1.4", "matplotlib>=3.5"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["probinfer"]

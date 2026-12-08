@@ -1,0 +1,15 @@
+# raw experiment logs (re-created by the scripts; summary.md and figures/ are committed)
+results/*.pkl
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
